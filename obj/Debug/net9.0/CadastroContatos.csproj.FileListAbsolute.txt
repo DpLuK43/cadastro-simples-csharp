@@ -1,0 +1,14 @@
+C:\Users\lucas\CadastroContatos\bin\Debug\net9.0\CadastroContatos.exe
+C:\Users\lucas\CadastroContatos\bin\Debug\net9.0\CadastroContatos.deps.json
+C:\Users\lucas\CadastroContatos\bin\Debug\net9.0\CadastroContatos.runtimeconfig.json
+C:\Users\lucas\CadastroContatos\bin\Debug\net9.0\CadastroContatos.dll
+C:\Users\lucas\CadastroContatos\bin\Debug\net9.0\CadastroContatos.pdb
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\CadastroContatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\CadastroContatos.AssemblyInfoInputs.cache
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\CadastroContatos.AssemblyInfo.cs
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\CadastroContatos.csproj.CoreCompileInputs.cache
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\CadastroContatos.dll
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\refint\CadastroContatos.dll
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\CadastroContatos.pdb
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\CadastroContatos.genruntimeconfig.cache
+C:\Users\lucas\CadastroContatos\obj\Debug\net9.0\ref\CadastroContatos.dll
